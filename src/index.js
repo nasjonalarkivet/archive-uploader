@@ -1,5 +1,5 @@
 import React from 'react'
-import ReactDOM from 'react-dom'
+import { createRoot } from 'react-dom/client'
 import { library } from '@fortawesome/fontawesome-svg-core'
 import { faCircleNotch, faInfoCircle, faPauseCircle, faPlayCircle, faTimes, faTimesCircle, faUpload } from '@fortawesome/free-solid-svg-icons'
 import App from './components/App/App'
@@ -18,5 +18,5 @@ library.add(
 )
 
 // Start the application
-
-ReactDOM.render(<App />, document.getElementById('root'))
+const root = createRoot(document.getElementById('root'))
+root.render(<App />, )

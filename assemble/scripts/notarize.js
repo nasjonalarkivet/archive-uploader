@@ -1,4 +1,4 @@
-const { notarize } = require('electron-notarize')
+import { notarize } from '@electron/notarize'
 
 const appleId = 'apple-developer@arkivverket.no'
 // eslint-disable-next-line quotes
